@@ -1,0 +1,48 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent-1: #1f6feb;
+  --accent-2: #0ea5e9;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: var(--bg);
+  color: #0f172a;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+nav {
+  background: linear-gradient(90deg, rgba(31,111,235,0.06), rgba(14,165,233,0.03));
+  padding: 14px 20px;
+  display:flex;
+  gap:16px;
+  align-items:center;
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+}
+
+nav a {
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  background: rgba(31,111,235,0.08);
+}
+
+h2 { font-size: 20px; margin: 0; }
+
+input, button {
+  font-family: inherit;
+}
